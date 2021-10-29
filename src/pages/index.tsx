@@ -10,6 +10,7 @@ const Home: NextPage = () => {
     <x.div
       // 🚫 must not be type error
       py={4}
+      color="red"
       opacity={{
         hover: 0.7,
         // ✅ must be type error as expected
