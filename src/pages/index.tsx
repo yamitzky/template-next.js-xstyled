@@ -13,7 +13,6 @@ const Home: NextPage = () => {
       opacity={{
         hover: 0.7,
         // ✅ must be type error as expected
-        hove: 'typo',
       }}
     >
       <Head>
